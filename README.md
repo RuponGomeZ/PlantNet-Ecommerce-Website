@@ -4,7 +4,7 @@
 
 ## 📋 Overview
 
-PlantNet is a modern, full-stack e-commerce platform specializing in plants and gardening products. It offers a seamless shopping experience with user roles including customers, sellers, and admins. The platform features secure authentication, product management, order processing, and payment integration.
+PlantNet is a modern, full-stack e-commerce platform specializing in plants and gardening products. It offers a seamless shopping experience with user roles including customers, sellers, and admins.
 
 ## ✨ Features
 
@@ -26,6 +26,60 @@ PlantNet is a modern, full-stack e-commerce platform specializing in plants and 
 - **Payment Gateway:** Stripe
 - **Email Service:** Nodemailer
 - **Deployment:** Firebase Hosting
+
+## 📦 Dependencies
+
+### Client Dependencies
+
+#### Core Framework & UI
+- **react** (^18.3.1) - UI library
+- **react-dom** (^18.3.1) - React DOM rendering
+- **react-router-dom** (^6.23.0) - Client-side routing
+
+#### Styling & UI Components
+- **tailwindcss** (^3.4.17) - Utility-first CSS framework
+- **daisyui** (^4.12.23) - Tailwind CSS component library
+- **@headlessui/react** (^2.2.0) - Unstyled, accessible UI components
+- **react-icons** (^5.4.0) - Icon library
+
+#### State Management & Data Fetching
+- **@tanstack/react-query** (^5.62.11) - Server state management
+- **axios** (^1.7.9) - HTTP client
+
+#### Payment & Authentication
+- **@stripe/react-stripe-js** (^3.1.1) - Stripe React components
+- **@stripe/stripe-js** (^5.5.0) - Stripe JavaScript library
+- **firebase** (^11.1.0) - Firebase services (authentication & hosting)
+
+#### Utilities & Enhancements
+- **react-helmet-async** (^2.0.5) - Manage document head
+- **react-hot-toast** (^2.4.1) - Toast notifications
+- **react-spinners** (^0.15.0) - Loading spinners
+- **react-date-range** (^2.0.1) - Date range picker
+- **recharts** (^2.15.0) - Chart library
+- **prop-types** (^15.8.1) - Runtime type checking
+
+### Client Dev Dependencies
+
+#### Build & Development
+- **vite** (^6.0.5) - Frontend build tool
+- **@vitejs/plugin-react** (^4.3.4) - Vite React plugin
+
+#### Code Quality
+- **eslint** (^9.17.0) - JavaScript linter
+- **@eslint/js** (^9.17.0) - ESLint configuration
+- **eslint-plugin-react** (^7.37.2) - React ESLint plugin
+- **eslint-plugin-react-hooks** (^5.0.0) - React hooks ESLint plugin
+- **eslint-plugin-react-refresh** (^0.4.16) - React refresh ESLint plugin
+
+#### Styling Tools
+- **postcss** (^8.4.49) - CSS transformation tool
+- **autoprefixer** (^10.4.20) - Add vendor prefixes to CSS
+
+#### TypeScript Support
+- **@types/react** (^18.3.18) - React TypeScript types
+- **@types/react-dom** (^18.3.5) - React DOM TypeScript types
+- **globals** (^15.14.0) - Global type definitions
 
 ## 🚀 Getting Started
 
